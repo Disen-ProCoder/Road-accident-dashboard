@@ -1,0 +1,25 @@
+weather_label,severity_label,n,pct
+Fine + high winds,Fatal,133,2.6
+Fine + high winds,Serious,1343,26.0
+Fine + high winds,Slight,3681,71.4
+Fine no wind,Fatal,6168,1.5
+Fine no wind,Serious,89527,22.3
+Fine no wind,Slight,305210,76.1
+Fog or mist,Fatal,67,2.9
+Fog or mist,Serious,558,24.3
+Fog or mist,Slight,1670,72.8
+Raining + high winds,Fatal,149,2.5
+Raining + high winds,Serious,1384,23.2
+Raining + high winds,Slight,4424,74.3
+Raining no wind,Fatal,775,1.4
+Raining no wind,Serious,12266,21.5
+Raining no wind,Slight,44139,77.2
+Snowing + high winds,Fatal,1,0.3
+Snowing + high winds,Serious,59,20.2
+Snowing + high winds,Slight,232,79.5
+Snowing no wind,Fatal,19,1.1
+Snowing no wind,Serious,365,21.0
+Snowing no wind,Slight,1357,77.9
+Unknown,Fatal,56,0.4
+Unknown,Serious,1672,11.5
+Unknown,Slight,12873,88.2

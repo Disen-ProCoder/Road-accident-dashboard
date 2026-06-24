@@ -1,0 +1,21 @@
+vehicle_type_label,Fatal,Serious,Slight
+Agricultural,95,607,1313
+Bus/Coach,207,3028,11054
+Car,8193,118419,501912
+Electric motorcycle,19,522,852
+Goods 3.5-7.5t,139,811,3110
+Goods 7.5t+,926,3051,9133
+Minibus,27,309,1099
+Mobility scooter,47,377,1047
+Motorcycle 125cc,340,9982,34118
+Motorcycle 500cc,188,3267,6034
+Motorcycle 500cc+,1148,10175,10491
+Motorcycle 50cc,17,1301,4005
+Motorcycle unknown,48,1018,1764
+Other,166,3251,8507
+Pedal cycle,551,20035,60632
+Ridden horse,2,123,254
+Taxi,128,2399,11833
+Tram,3,34,53
+Unknown,54,786,3479
+Van/Goods <=3.5t,963,11706,45416

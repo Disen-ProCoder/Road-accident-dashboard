@@ -1,0 +1,41 @@
+weather_label,surface_label,accidents,fatals,fatal_rate
+Fine + high winds,Dry,3178,80,2.52
+Fine + high winds,Flood over 3cm,10,0,0.0
+Fine + high winds,Frost or ice,53,0,0.0
+Fine + high winds,Snow,12,0,0.0
+Fine + high winds,Wet or damp,1875,53,2.83
+Fine no wind,Dry,341050,4993,1.46
+Fine no wind,Flood over 3cm,102,3,2.94
+Fine no wind,Frost or ice,3694,53,1.43
+Fine no wind,Snow,149,2,1.34
+Fine no wind,Wet or damp,53297,1111,2.08
+Fog or mist,Dry,455,14,3.08
+Fog or mist,Flood over 3cm,1,0,0.0
+Fog or mist,Frost or ice,249,3,1.2
+Fog or mist,Snow,6,0,0.0
+Fog or mist,Wet or damp,1571,50,3.18
+Raining + high winds,Dry,58,3,5.17
+Raining + high winds,Flood over 3cm,237,6,2.53
+Raining + high winds,Frost or ice,30,0,0.0
+Raining + high winds,Snow,7,0,0.0
+Raining + high winds,Wet or damp,5600,140,2.5
+Raining no wind,Dry,1301,13,1.0
+Raining no wind,Flood over 3cm,439,13,2.96
+Raining no wind,Frost or ice,144,1,0.69
+Raining no wind,Snow,60,0,0.0
+Raining no wind,Wet or damp,54850,748,1.36
+Snowing + high winds,Dry,5,0,0.0
+Snowing + high winds,Flood over 3cm,3,0,0.0
+Snowing + high winds,Frost or ice,59,0,0.0
+Snowing + high winds,Snow,151,0,0.0
+Snowing + high winds,Wet or damp,74,1,1.35
+Snowing no wind,Dry,47,1,2.13
+Snowing no wind,Flood over 3cm,2,0,0.0
+Snowing no wind,Frost or ice,380,1,0.26
+Snowing no wind,Snow,819,8,0.98
+Snowing no wind,Wet or damp,476,9,1.89
+Unknown,Dry,7003,31,0.44
+Unknown,Flood over 3cm,12,0,0.0
+Unknown,Frost or ice,73,0,0.0
+Unknown,Snow,9,0,0.0
+Unknown,Wet or damp,1478,20,1.35

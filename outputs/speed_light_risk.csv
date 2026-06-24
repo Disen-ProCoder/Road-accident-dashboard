@@ -1,0 +1,31 @@
+Speed_limit,light_label,accidents,fatals,fatal_rate
+20,Dark - lights lit,20115,126,0.63
+20,Dark - lights unlit,514,4,0.78
+20,Dark - no lighting,408,1,0.25
+20,Dark - unknown,1822,2,0.11
+20,Daylight,56368,227,0.4
+30,Dark - lights lit,65387,924,1.41
+30,Dark - lights unlit,2001,35,1.75
+30,Dark - no lighting,3364,60,1.78
+30,Dark - unknown,5185,53,1.02
+30,Daylight,193938,1291,0.67
+40,Dark - lights lit,9322,253,2.71
+40,Dark - lights unlit,343,14,4.08
+40,Dark - no lighting,2499,83,3.32
+40,Dark - unknown,676,12,1.78
+40,Daylight,30881,410,1.33
+50,Dark - lights lit,3218,94,2.92
+50,Dark - lights unlit,178,13,7.3
+50,Dark - no lighting,2465,142,5.76
+50,Dark - unknown,295,17,5.76
+50,Daylight,15675,390,2.49
+60,Dark - lights lit,2315,56,2.42
+60,Dark - lights unlit,335,14,4.18
+60,Dark - no lighting,13565,691,5.09
+60,Dark - unknown,678,34,5.01
+60,Daylight,44488,1619,3.64
+70,Dark - lights lit,3783,128,3.38
+70,Dark - lights unlit,300,17,5.67
+70,Dark - no lighting,4285,329,7.68
+70,Dark - unknown,542,25,4.61
+70,Daylight,18431,423,2.3
